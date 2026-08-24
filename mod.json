@@ -1,0 +1,16 @@
+{
+    "geode": "5.9.0",
+    "gd": {
+        "win": "2.2081"
+    },
+    "id": "bergushGD.fakedailylevels",
+    "version": "v1.0.0",
+    "name": "Fake Daily Levels",
+    "developer": "bergushGD",
+    "description": "Do you wanted your level as the daily level then this mod is perfekt for you now you can change any level into the daily level",
+    "resources": {
+        "sprites": [
+            "resources/*.png"
+        ]
+    }
+}
